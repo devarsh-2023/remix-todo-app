@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "remix dev",
     "build": "remix build",
-    "start": "remix-serve build"
+    "start": "remix-serve build",
+    "export": "remix export"
   },
   "dependencies": {
     "@remix-run/node": "^2.7.0",
