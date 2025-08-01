@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../app/entry.client.tsx"],
+  "sourcesContent": ["// REMIX HMR BEGIN\nimport * as __hmr__ from \"remix:hmr\";\nif (import.meta) {\nimport.meta.hot = __hmr__.createHotContext(\n//@ts-expect-error\n\"app\\\\entry.client.tsx\"\n);\nimport.meta.hot.lastModified = \"1752572492234.0117\";\n}\n// REMIX HMR END\n\nimport { RemixBrowser } from \"@remix-run/react\";\nimport { hydrateRoot } from \"react-dom/client\";\nimport { StrictMode } from \"react\";\n\nhydrateRoot(\n  document,\n  <StrictMode>\n    <RemixBrowser />\n  </StrictMode>\n);\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;AAYA,oBAA4B;AAC5B,IAAAA,gBAA2B;AAKvB;AAhBJ,IAAI,aAAa;AACjB,cAAY,MAAc;AAAA;AAAA,IAE1B;AAAA,EACA;AACA,cAAY,IAAI,eAAe;AAC/B;AAAA,IAOA;AAAA,EACE;AAAA,EACA,mDAAC,4BACC,6DAAC,kBAAD;AAAA;AAAA;AAAA;AAAA,SAAc,KADhB;AAAA;AAAA;AAAA;AAAA,SAEA;AACF;",
+  "names": ["import_react"]
+}
